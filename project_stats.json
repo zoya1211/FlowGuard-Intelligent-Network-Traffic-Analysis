@@ -1,0 +1,13 @@
+{
+    "total_records": 2096808,
+    "traffic_categories": 27,
+    "dbscan_noise": 211,
+    "dbscan_sample": 5000,
+    "pca_variance": 86.31,
+    "kmeans_silhouette": 0.7141086726519182,
+    "kmeans_db": 0.38915563923516777,
+    "kmeans_ch": 7391.123752298704,
+    "hier_silhouette": 0.7152329994458759,
+    "hier_db": 0.6620942708599191,
+    "hier_ch": 6478.504614289547
+}

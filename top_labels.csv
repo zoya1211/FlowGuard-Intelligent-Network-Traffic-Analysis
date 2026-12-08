@@ -1,0 +1,11 @@
+Traffic Label,count
+BENIGN,1582539
+Portscan,159066
+DoS Hulk,158468
+DDoS,95144
+Infiltration - Portscan,68626
+DoS GoldenEye,7567
+Botnet - Attempted,4067
+FTP-Patator,3972
+DoS Slowloris,3859
+DoS Slowhttptest - Attempted,3368

@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Raw CICIDS dataset
+data/raw/
+data/CICIDS-2017/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
